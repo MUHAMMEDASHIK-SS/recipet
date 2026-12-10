@@ -20,6 +20,7 @@ body{
     line-height: 1.5;
     display:grid;
     padding-top:5rem;
+    font-size:16px;
 }
 
 #main{
@@ -27,10 +28,11 @@ body{
    width:50rem;
    border-radius: 1rem;
    padding:2rem;
+   color:var(--Stone-600);
 }
 .image{
     width:46rem;
-    height: 26rem;
+    height: 24rem;
 }
 .image img{
     width:100%;
@@ -58,6 +60,7 @@ h2{
     font-family:'outfit', sans-serif;
     font-weight: 600;
     padding:1rem 0;
+     color:var(--Brown-800);
 }
 .time{
     background-color: var(--Rose-50);
@@ -79,4 +82,38 @@ h2{
 .ingredient span{
     padding-left: 1rem;
     line-height: 2rem;
+}
+.instruction{
+    padding:1rem 0;
+}
+.item{
+    display:flex;
+    gap:1.5rem;
+    margin-bottom: .5rem;
+}
+.number{
+    color:var(--Brown-800);
+}
+.item span{
+    color:var(--Stone-900);
+    font-weight: 600;
+}
+.nutriintro{
+    padding:0 0 1rem  0;
+}
+.nutri {
+    display:flex;
+    padding: 0.5rem 2rem; 
+    border-bottom: 1px solid var(--Stone-150);
+    
+}
+.nutri p:first-child{
+    width:20rem;
+}
+.nutri:last-child{
+    border-bottom: none;
+}
+.amount{
+    color:var(--Brown-800);
+    font-weight: 600;
 }
